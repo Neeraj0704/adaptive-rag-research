@@ -1,0 +1,54 @@
+# Operating system and editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Python environments, caches, and build products
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Datasets, models, and generated experiment files
+data/
+datasets/
+models/
+checkpoints/
+artifacts/
+outputs/
+results/
+runs/
+logs/
+wandb/
+*.log
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.faiss
+*.index
+
+# Local literature and the earlier literature review
+*.pdf
+*.ppt
+*.pptx
+/RESEARCH_PROJECT_REVIEW.md
+/paper_inventory.json
